@@ -1,0 +1,24 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: sms-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - sms_mongo_data:/data/db
+
+  sms:
+    build: .
+    container_name: sms-app
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      PORT: 5000
+      MONGODB_URI: mongodb://mongo:27017/studentDB
+    depends_on:
+      - mongo
+
+volumes:
+  sms_mongo_data:

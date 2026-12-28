@@ -1,0 +1,16 @@
+{
+  "name": "exp-09-express-mongodb-api",
+  "version": "1.0.0",
+  "description": "Experiment 9: Express + MongoDB REST API for /students CRUD",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mongoose": "^8.10.1"
+  }
+}

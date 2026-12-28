@@ -1,0 +1,24 @@
+services:
+  mongo:
+    image: mongo:7
+    container_name: exp11-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  api:
+    build: .
+    container_name: exp11-node-api
+    restart: unless-stopped
+    ports:
+      - "5002:5002"
+    environment:
+      PORT: 5002
+      MONGODB_URI: mongodb://mongo:27017/studentDB
+    depends_on:
+      - mongo
+
+volumes:
+  mongo_data:

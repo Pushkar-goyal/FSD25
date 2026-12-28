@@ -1,0 +1,8 @@
+{
+  "name": "exp-05-node-crud-routes",
+  "version": "1.0.0",
+  "description": "Experiment 5: Pure Node.js HTTP routes handling GET, POST, PUT, and DELETE",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
