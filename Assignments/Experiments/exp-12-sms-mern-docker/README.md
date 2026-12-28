@@ -27,6 +27,6 @@ Open `http://localhost:5000`.
 
 ## Deploy on Render (Docker)
 1. Provision a MongoDB Atlas database and copy its connection string.
-2. In Render, create a new **Web Service** pointing to `Pushkar-goyal/FSD25`, set **Root Directory** to `Experiments/exp-12-sms-mern-docker`, and select **Docker** runtime (uses `Dockerfile` / `render.yaml`).
+2. In Render, create a new **Web Service** pointing to `Pushkar-goyal/FSD25`, set **Root Directory** to `Assignments/Experiments/exp-12-sms-mern-docker`, and select **Docker** runtime (uses `Dockerfile` / `render.yaml`).
 3. Set environment variable `MONGODB_URI` to your MongoDB Atlas URI.
 4. Health check path: `/api/health`.
